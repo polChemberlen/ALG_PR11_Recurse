@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ALG_PR11_Recurse", "ALG_PR11_Recurse.csproj", "{06A0FB6B-175E-4FD4-9024-F7F92381DE36}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06A0FB6B-175E-4FD4-9024-F7F92381DE36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06A0FB6B-175E-4FD4-9024-F7F92381DE36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06A0FB6B-175E-4FD4-9024-F7F92381DE36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06A0FB6B-175E-4FD4-9024-F7F92381DE36}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7BB04DC-EF23-4D00-B8F7-E03375B3979F}
+	EndGlobalSection
+EndGlobal
